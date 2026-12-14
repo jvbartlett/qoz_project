@@ -16,9 +16,9 @@ The Opportunity Zones program was created under the first Trump administration, 
 
 **Interactive Webmap**
 
-Passaic County, NJ, assessed values, demographic indicators, and building investment, 2016-2026.
+Passaic County, NJ: assessed values, demographic indicators, and building investment, 2016-2026.
 <iframe src="passaicwebmapV3.html" height = "750" width = "1000" ></iframe>
-View the interactive map [as its own page here](passaicwebmapV2_draft.html).
+[View the interactive map as its own page here](passaicwebmapV3.html).
 
 ## Data and Methodology
 
