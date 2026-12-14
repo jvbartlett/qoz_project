@@ -15,6 +15,7 @@ Put static maps here
 Put static maps here
 
 **Interactive Webmap**
+
 Passaic County, NJ, assessed values, demographic indicators, and building investment, 2016-2026.
 <iframe src="passaicwebmapV2_draft.html" height = "750" width = "1000" ></iframe>
 View the interactive map [as its own page here](passaicwebmapV2_draft.html).
