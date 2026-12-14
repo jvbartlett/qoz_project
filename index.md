@@ -4,20 +4,20 @@ Command Line GIS, Fall 2026 (34:970:595)
 
 **Opportunity Zones**
 
-Opportunity Zones are (describe QOZ program). This project serves as the beginning of an attempt to determine  how investors have responded to Opportunity Zone designations in New Jersey. Passaic County was chosen as a site due to its geographical diversity and its concentration of QOZs. The maps below Opportunity Zone designation with permitted building investment, land use characteristics, assessed tax value, and socio-economic indicators.
+The Opportunity Zones program was created under the first Trump administration, and provides significant capital gains tax advantages for qualified investments in certain designated low-income census tracts (Qualified Opportunity Zones). This project serves as the beginning of an attempt to determine  how investors have responded to Opportunity Zone designations in New Jersey. Passaic County was chosen as a site due to its geographical diversity and its concentration of QOZs. The maps below Opportunity Zone designation with permitted building investment, land use characteristics, assessed tax value, and socio-economic indicators.
 
 **Paterson, NJ Opportunity Zone Profile**
 
-Put static maps here
+![Land Use and Building Investment in Paterson, NJ](Paterson_maps.png)
 
 **Passaic, NJ Opportunity Zone Profile**
 
-Put static maps here
+![Land Use and Building Investment in Passaic, NJ](passaic_maps.png)
 
 **Interactive Webmap**
 
 Passaic County, NJ, assessed values, demographic indicators, and building investment, 2016-2026.
-<iframe src="passaicwebmapV2_draft.html" height = "750" width = "1000" ></iframe>
+<iframe src="passaicwebmapV3.html" height = "750" width = "1000" ></iframe>
 View the interactive map [as its own page here](passaicwebmapV2_draft.html).
 
 ## Data and Methodology
